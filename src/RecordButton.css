@@ -1,0 +1,6 @@
+.record-start {display:inline-grid;justify-items:center;gap:8px;text-align:center;vertical-align:middle;}
+.record-start > button {display:grid;place-items:center;inline-size:64px;block-size:64px;min-width:64px;padding:0;border-radius:50%;border:0;background:#245b47;color:white;cursor:pointer;box-shadow:0 0 0 5px #245b4715;}
+.record-start > button:focus-visible {outline:3px solid #996218;outline-offset:5px;}
+.record-start > button:disabled {opacity:.55;cursor:wait;}
+.record-start > span {font:500 14px/1.4 system-ui,sans-serif;}
+.record-start > button > svg {stroke:#fff;}

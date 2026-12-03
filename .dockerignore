@@ -1,0 +1,8 @@
+.git
+dist
+node_modules
+test-results
+playwright-report
+.codex-backups
+*.log
+.env*

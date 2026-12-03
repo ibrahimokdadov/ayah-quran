@@ -1,0 +1,25 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+.vite/
+*.log
+*.tsbuildinfo
+.codex-backups/
+.env
+.env.*
+surah-strip-preview.png
+
+# Local research, private recordings and deployment credentials
+/docs/memorization-prototype.md
+/docs/*-summary.json
+/docs/passage-regression-results.json
+*.wav
+*.mp3
+*.webm
+*.pem
+*.key
+*.pfx
+*.p12
+.envrc
+.gitleaks-report*
